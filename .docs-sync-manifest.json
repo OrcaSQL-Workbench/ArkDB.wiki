@@ -2,6 +2,13 @@
   "version": 1,
   "files": [
     "Home.md",
+    "PostgreSQL 下载与快速接入.md",
+    "PostgreSQL 事务、取消与超时.md",
+    "PostgreSQL 元数据.md",
+    "PostgreSQL 接口与配置参考.md",
+    "PostgreSQL 数据类型、错误与兼容性.md",
+    "PostgreSQL 查询、参数与流式读取.md",
+    "PostgreSQL 连接配置与 TLS.md",
     "Worker 集成.md",
     "_Footer.md",
     "_Sidebar.md",
